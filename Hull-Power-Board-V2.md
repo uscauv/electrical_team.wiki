@@ -97,3 +97,4 @@ Power Board
 
 Order 1/2/2015 
 [R2](http://www.digikey.com/product-detail/en/ERJ-P14F1071U/P16085CT-ND/3982433)
+MCU1: Mbed NXP 1768 ARM Cortex M3
