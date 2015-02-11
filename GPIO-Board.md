@@ -10,7 +10,7 @@ Included below are additional details about the project, such as requirements an
 
 ## Requirements
 
-1. The board will fit inside the hull (5' x 6" board size max)
+1. The board will fit inside the hull (5" x 6" board size max)
 2. Interfaces with the computer and is also powered through the computer. The board will be connected to the computer serially (USB).
 3. The board will run on an Arduino board with ATmega microcontroller.
 4. The board will support up to three temperature sensors (but only one, maybe two necessary). At least one sensor must be placed around the exterior of the sub.
