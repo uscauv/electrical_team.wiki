@@ -8,6 +8,9 @@ Test the thermal loading on the board and see if more heat sinking is required. 
 ## MBED
 The Mbed has a Vin of 5V but the ADC ranges from 0 - 3.3 V.  It only has 6 analog inputs though so that means the battery 1 voltage, battery 2 voltage, wall current, battery 1 current, battery 2 current, 5 volt current, 5 Volt voltage, 12 volt voltage, so on .  This means that the mbed will not work for the final product so we should start working on something else.  
 
+## Interface MCU
+This micro controller is for interfacing with the computer and other digital devices.  It is mainly so that there is an easy way to program another MCU on the fly.  
+
 ## Battery Monitoring
 Getting some current shunt resistors and getting them hooked up to an adc. 
 
@@ -47,6 +50,7 @@ Power Board
 
 |Designator |Component | Notes | Digikey|
 |-----------|----------|----------------|----------|
+|MCU1 | [LPC11U34FBD48/311]{http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=166342327&uq=635592148945956986&CSRT=8962813545509523597}| Interface MCU|
 |U1 | [LMZ23610](http://www.ti.com/lit/ds/symlink/lmz23610.pdf)|5 volt regulator (master)|
 |U2 | [LMZ23610](http://www.ti.com/lit/ds/symlink/lmz23610.pdf)|5 volt regulator (slave)|
 |U3 | [LMZ14203H](http://www.ti.com/lit/ds/symlink/lmz14203h.pdf)| 12 volt regulator|
