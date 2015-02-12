@@ -95,10 +95,16 @@ Power Board
 |R9| 1.07k 1210 Resitor| 12V Enable bottom (Renb)|
 |R10| 5.62k 1210 Resistor | 3.3V Feedback Bottom (Rfbb)|
 |R11| 1.07k 1210 Resistor | 3.3V Feedback Top (Rfbt) |
-|R12| 470k 1210 Resistor  | Pull Down resistor for Battery1InUse |
-|R13| 470k 1210 Resistor  | Pull Down resistor for Battery2InUse |
+|R12| 470k 0603 Resistor  | Pull Down resistor for Battery1InUse |
+|R13| 470k 0603 Resistor  | Pull Down resistor for Battery2InUse |
+|R14| 3.5k 0603 Resistor | USB ISP Selector Bit Voltage divider top|
+|R15| 5.3k 0603 Resistor | USB ISP Selector Bit Voltage divider bottom| 
 |P1 |100 Pos Male Card Edge connector| Need to check the spacing of the female connector  |
 
-Order 1/2/2015 
-[R2](http://www.digikey.com/product-detail/en/ERJ-P14F1071U/P16085CT-ND/3982433)
-MCU1: Mbed NXP 1768 ARM Cortex M3
+Need to order 2/11/2015
+R12
+R13
+R14
+R15
+MCU1
+ 
