@@ -1,0 +1,1 @@
+The purpose the project is to create a kill switch.
