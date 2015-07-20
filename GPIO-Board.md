@@ -17,7 +17,13 @@ Included below are additional details about the project, such as requirements an
 5. The board will support up to four pressure sensors (but only one, maybe two necessary). At least one sensor must be placed around the exterior of the sub. The sensor(s) must also withstand 2x pressure at a depth of 40 feet, and raw data from the sensor should be converted to yield an estimation of sub depth.
 6. The board will have a good number of extra analog and digital pins that are also easy to access for connection to additional instruments should the need arise.
 
-## Reference Links
+## Progress
+
+I'm using the standard Arduino board design as my backbone and working on implementing the temperature and pressure sensing functions from there. I downloaded the board reference schematic file from the Arduino website, which was an EAGLE file, and imported it to Altium. Because I don't have my own personal Arduino, I can't physically test the design so I'll have to use the internet to really make sure that the design works.
+
+I'm working off of the Arduino Uno design to simplify things for the moment, but because the focus is on GPIO, I'll probably work off of something with a lot more GPIO pins in the near future, like a Mega 2560.
+
+# Reference Links
 
 [Arduino Homepage](http://www.arduino.cc/)
 
