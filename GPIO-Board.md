@@ -6,7 +6,7 @@ This PCB will interface with different sensors and instruments located throughou
 
 # Specifics
 
-Included below are additional details about the project, such as requirements and reference links.
+Included below are additional details about the project.
 
 ## Requirements
 
