@@ -28,7 +28,7 @@ As mentioned above, the pressure sensors should be able to withstand twice the p
 
 ### Progress
 
-I'm using a standard Arduino board design as my backbone and working on implementing the temperature and pressure sensing functions from there. I downloaded the board reference schematic file from the Arduino site, which was an EAGLE file, and imported it to Altium. Because I don't have my own personal Arduino, I can't physically test the design so I'll have to use the internet to really make sure that the design works.
+I'm using a standard Arduino board design as my backbone and working on implementing the temperature and pressure sensing functions from there. I downloaded the board reference schematic file from the Arduino site, which was an EAGLE file, and imported it to Altium. Because I don't have my own personal Arduino, I can't physically test the design so I'll have to use the internet to really make sure that the design works (at least until I can get my hands on one).
 
 I'm working off of the [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno) design to simplify things for the moment, but because the focus is on GPIO, I'll probably work off of something with a lot more GPIO pins in the near future, like a [Mega 2560](https://www.arduino.cc/en/Main/ArduinoBoardMega2560).
 
