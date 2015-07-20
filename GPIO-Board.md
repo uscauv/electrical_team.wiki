@@ -36,7 +36,7 @@ I'm working off of the [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoard
 
 I ran into some trouble with the last sensors I picked out from DigiKey because it turned out they could only be ordered in bulk (also too expensive). These are the new sensors that I picked out:
 
-_Temperature sensor:_
+_Temperature sensor (TO-92 package):_
 
 | [Maxim Integrated DS18B20+T&R](http://www.digikey.com/product-detail/en/DS18B20%2BT%26R/DS18B20%2BT%26RCT-ND/3478852) |
 | :-----: |
