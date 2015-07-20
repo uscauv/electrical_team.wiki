@@ -1,4 +1,4 @@
-This is the wiki for the GPIO (General-Purpose Input/Output) Board project under USC AUV's Electrical Team.
+GPIO (General-Purpose Input/Output)
 
 # Overview
 
@@ -10,12 +10,21 @@ Included below are additional details about the project.
 
 ### Requirements
 
-1. The board will fit inside the hull (5" x 6" board size max)
-2. Interfaces with the computer and is also powered through the computer. The board will be connected to the computer serially (USB).
-3. The board will run on an Arduino board with ATmega microcontroller.
-4. The board will support up to three temperature sensors (but only one, maybe two necessary). At least one sensor must be placed around the exterior of the sub.
-5. The board will support up to four pressure sensors (but only one, maybe two necessary). At least one sensor must be placed around the exterior of the sub. The sensor(s) must also withstand 2x pressure at a depth of 40 feet, and raw data from the sensor should be converted to yield an estimation of sub depth.
-6. The board will have a good number of extra analog and digital pins that are also easy to access for connection to additional instruments should the need arise.
++ The board will fit inside the hull (5" x 6" board size max)
++ Interfaces with the computer and is also powered through the computer. The board will be connected to the computer serially (USB).
++ The board will run on an Arduino board with ATmega microcontroller.
++ The board will support up to three temperature sensors (but only one, maybe two necessary). At least one sensor must be placed around the exterior of the sub.
++ The board will support up to four pressure sensors (but only one, maybe two necessary). At least one sensor must be placed around the exterior of the sub. The sensor(s) must also withstand 2x pressure at a depth of 40 feet, and raw data from the sensor should be converted to yield an estimation of sub depth.
++ The board will have a good number of extra analog and digital pins that are also easy to access for connection to additional instruments should the need arise.
+
+As mentioned above, the pressure sensors should be able to withstand twice the pressure at a depth of 40 feet. That would be:
+
+|  *@ 40 ft down*   | 1x Pressure | 2x Pressure |
+| :---------------: | :---------: | :---------: |
+|  **kilopascals**  | 223.877 kPa | 447.754 kPa |
+|  **atmospheres**  | 2.20949 atm | 4.41898 atm |
+| **lbs / sq inch** | 32.4706 psi | 64.9412 psi |
+|     **bars**      |2238.77 mbar |4477.54 mbar |
 
 ### Progress
 
@@ -25,9 +34,21 @@ I'm working off of the [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoard
 
 ### Parts
 
-I ran into some trouble with the last sensors I picked out from DigiKey because it turned out they could only be ordered in bulk. These are the new sensors that I picked out, both temperature and pressure:
+I ran into some trouble with the last sensors I picked out from DigiKey because it turned out they could only be ordered in bulk. These are the new sensors that I picked out:
 
+_Temperature sensor:_
 
+| [Maxim Integrated DS18B20+T&R](http://www.digikey.com/product-detail/en/DS18B20%2BT%26R/DS18B20%2BT%26RCT-ND/3478852) |
+| :-----: |
+| **Voltage Supply:** 3 V ~ 5.5 V |    
+| **Operating Temperature:** -67 F ~ 257 F |
+
+_Pressure Sensor:_
+
+| idk yet the ones i looked at so far are too expensive |
+| :-----: |
+| **Voltage Supply:** ? |    
+| **Operating Pressure:** ? |
 
 ## Reference Links
 
