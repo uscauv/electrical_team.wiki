@@ -34,7 +34,7 @@ I'm working off of the [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoard
 
 ### Parts
 
-I ran into some trouble with the last sensors I picked out from DigiKey because it turned out they could only be ordered in bulk. These are the new sensors that I picked out:
+I ran into some trouble with the last sensors I picked out from DigiKey because it turned out they could only be ordered in bulk (also too expensive). These are the new sensors that I picked out:
 
 _Temperature sensor:_
 
